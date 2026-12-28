@@ -18,7 +18,7 @@ Use strokeRect() for a rectangle.
 Use arc() for a circle.
 Display the drawn shape on the canvas.
 PROGRAM
-<html>
+~~~<html>
 <head>
     <title>Smiley</title>
     <style>
@@ -55,6 +55,7 @@ PROGRAM
     </script>
 </body>
 </html>
+~~~
 OUTPUT
 <img width="662" height="455" alt="image" src="https://github.com/user-attachments/assets/bc79a238-e30b-4860-8bab-a1647ecd215d" />
 
